@@ -1,0 +1,17 @@
+{
+  "USA": [
+    "https://www.usa.gov/"
+  ],
+  "UK": [
+    "https://www.gov.uk/"
+  ],
+  "EU": [
+    "https://ec.europa.eu/"
+  ],
+  "RUS": [
+    "http://government.ru/"
+  ],
+  "CN": [
+    "http://www.gov.cn/"
+  ]
+}
